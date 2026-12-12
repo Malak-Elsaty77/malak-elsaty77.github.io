@@ -106,6 +106,32 @@ svg .fill { fill: currentColor; stroke: none; }
 .hero h1 { font-family: var(--display); font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 700; letter-spacing: -.5px; }
 .role { font-size: clamp(1.15rem, 2.4vw, 1.45rem); color: var(--muted); margin: .4em 0 1em; }
 .role .dot { color: var(--accent); }
+.role { min-height: 1.6em; }
+.caret {
+  display: inline-block; width: 2px; height: 1.1em; margin-left: 3px; vertical-align: -0.15em;
+  background: var(--accent); animation: caret-blink 1s steps(1) infinite;
+}
+@keyframes caret-blink { 50% { opacity: 0; } }
+
+/* ---------- Custom cursor ---------- */
+.cursor-dot, .cursor-ring {
+  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; border-radius: 50%;
+  opacity: 0; transition: opacity .3s ease;
+}
+.cursor-dot { width: 8px; height: 8px; margin: -4px 0 0 -4px; background: var(--accent); }
+.cursor-ring {
+  width: 36px; height: 36px; margin: -18px 0 0 -18px; border: 1.5px solid var(--accent);
+  transition: opacity .3s ease, width .25s ease, height .25s ease, margin .25s ease, background-color .25s ease, border-color .25s ease;
+}
+.has-cursor .cursor-dot, .has-cursor .cursor-ring { opacity: 1; }
+.has-cursor.cursor-hidden .cursor-dot, .has-cursor.cursor-hidden .cursor-ring { opacity: 0; }
+.cursor-ring.hover { width: 58px; height: 58px; margin: -29px 0 0 -29px; background: var(--accent-soft); border-color: transparent; }
+.cursor-ring.down { width: 26px; height: 26px; margin: -13px 0 0 -13px; }
+.cursor-spark {
+  position: fixed; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; pointer-events: none; z-index: 9998;
+  background: var(--accent); animation: spark .6s ease-out forwards;
+}
+@keyframes spark { to { transform: translate(var(--dx), var(--dy)) scale(0); opacity: 0; } }
 .lead { font-size: 1.08rem; color: var(--muted); max-width: 520px; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 26px; }
 .socials { display: flex; gap: 10px; }

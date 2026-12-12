@@ -67,4 +67,91 @@
   }
 
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Typing effect: types "Front-End Developer · React", pauses, erases, repeats
+  var typed = document.querySelector('.typed');
+  if (typed && !reduceMotion) {
+    var parts = [
+      { text: 'Front-End Developer ', cls: '' },
+      { text: '·', cls: 'dot' },
+      { text: ' React', cls: '' }
+    ];
+    var total = parts.reduce(function (n, p) { return n + p.text.length; }, 0);
+    var count = 0, deleting = false;
+
+    function render(n) {
+      var html = '', left = n;
+      parts.forEach(function (p) {
+        if (left <= 0) return;
+        var piece = p.text.slice(0, left);
+        left -= piece.length;
+        html += p.cls ? '<span class="' + p.cls + '">' + piece + '</span>' : piece;
+      });
+      typed.innerHTML = html;
+    }
+
+    function tick() {
+      var delay;
+      if (!deleting) {
+        count++;
+        delay = 85 + Math.random() * 60;
+        if (count === total) { deleting = true; delay = 1800; }
+      } else {
+        count--;
+        delay = 40;
+        if (count === 0) { deleting = false; delay = 500; }
+      }
+      render(count);
+      setTimeout(tick, delay);
+    }
+    render(0);
+    setTimeout(tick, 600);
+  }
+
+  // Custom cursor: dot + trailing ring, grows over links/buttons, sparks on click
+  var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (fine && !reduceMotion) {
+    var dot = document.querySelector('.cursor-dot');
+    var ring = document.querySelector('.cursor-ring');
+    var mx = -100, my = -100, rx = -100, ry = -100;
+
+    document.addEventListener('mousemove', function (e) {
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = 'translate(' + mx + 'px,' + my + 'px)';
+      root.classList.add('has-cursor');
+      root.classList.remove('cursor-hidden');
+    });
+    document.addEventListener('mouseleave', function () { root.classList.add('cursor-hidden'); });
+    document.addEventListener('mouseenter', function () { root.classList.remove('cursor-hidden'); });
+
+    (function follow() {
+      rx += (mx - rx) * 0.18;
+      ry += (my - ry) * 0.18;
+      ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px)';
+      requestAnimationFrame(follow);
+    })();
+
+    var hoverSel = 'a, button, .card, .contact-card, .achievement, .chips li';
+    document.addEventListener('mouseover', function (e) {
+      ring.classList.toggle('hover', !!e.target.closest(hoverSel));
+    });
+    document.addEventListener('mousedown', function () { ring.classList.add('down'); });
+    document.addEventListener('mouseup', function () { ring.classList.remove('down'); });
+
+    document.addEventListener('click', function (e) {
+      for (var i = 0; i < 8; i++) {
+        var s = document.createElement('span');
+        var a = (Math.PI * 2 * i) / 8, d = 22 + Math.random() * 14;
+        s.className = 'cursor-spark';
+        s.style.left = e.clientX + 'px';
+        s.style.top = e.clientY + 'px';
+        s.style.setProperty('--dx', Math.cos(a) * d + 'px');
+        s.style.setProperty('--dy', Math.sin(a) * d + 'px');
+        document.body.appendChild(s);
+        setTimeout(function (el) { el.remove(); }.bind(null, s), 650);
+      }
+    });
+  }
 })();
