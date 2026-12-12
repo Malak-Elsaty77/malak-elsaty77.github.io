@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malak El-Safty | Front-End Developer</title>
+<meta name="description" content="Portfolio of Malak El-Safty, Front-End Developer (React) and Mathematics & Computer Science student at Menoufia University.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236b1d2a'/%3E%3Ctext x='32' y='43' font-family='Segoe UI,Arial' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  })();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a href="#top" class="logo" aria-label="Back to top">Malak<span>.</span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Malak El-Safty</h1>
+        <p class="role">Front-End Developer <span class="dot">·</span> React</p>
+        <p class="lead">I build modern, responsive and user-friendly websites, and I care about the details that make an interface feel right.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#projects">View my work</a>
+          <a class="btn btn-ghost" href="assets/Malak_ElSafty_CV.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>
+            Download CV
+          </a>
+        </div>
+        <ul class="socials" aria-label="Social links">
+          <li><a href="https://github.com/Malak-Elsaty77" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/malak-elsafty/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg></a></li>
+          <li><a href="mailto:elsaftymalak920@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <img src="assets/malak.webp" alt="Portrait of Malak El-Safty" width="420" height="560">
+        </div>
+        <div class="badge badge-1"><span class="badge-dot"></span>Open to internships</div>
+        <div class="badge badge-2">React · JavaScript</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="kicker">About me</p>
+        <h2>Turning ideas into clean, usable web experiences</h2>
+      </div>
+      <div class="about-text reveal">
+        <p>I'm Malak, a student at the Faculty of Science, Menoufia University, specializing in Mathematics and Computer Science. I'm a Front-End Developer who enjoys creating modern, responsive and user-friendly websites.</p>
+        <p>I work with HTML, CSS and JavaScript, and I'm growing my React skills through the IEEE training program. I keep improving through hands-on projects and by learning new technologies.</p>
+        <p>I like turning creative ideas into functional web experiences, with close attention to detail, design and user experience. My goal is to grow as a developer, build meaningful digital solutions and deliver high-quality work that meets clients' needs.</p>
+        <dl class="facts">
+          <div><dt>Location</dt><dd>Tala, Menoufia, Egypt</dd></div>
+          <div><dt>Education</dt><dd>B.Sc. Math &amp; CS, 2028</dd></div>
+          <div><dt>Languages</dt><dd>Arabic, English</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="education">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Education</p>
+        <h2>Academic background</h2>
+      </div>
+      <article class="edu reveal">
+        <div class="edu-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg></div>
+        <div class="edu-body">
+          <div class="edu-top">
+            <h3>B.Sc. in Mathematics &amp; Computer Science</h3>
+            <span class="pill">Expected 2028</span>
+          </div>
+          <p class="where">Faculty of Science, Menoufia University</p>
+          <p>A program that combines mathematics with computer science, building strong analytical and problem-solving skills alongside programming.</p>
+          <ul class="chips small"><li>Data Structures</li><li>Algorithms</li><li>Object-Oriented Programming</li><li>Databases</li><li>Discrete Mathematics</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Experience</p>
+        <h2>Training &amp; hands-on work</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when">Dec 2026 – Present</span>
+          <h3>React Front-End Trainee</h3>
+          <p class="where">IEEE</p>
+          <p>Training on single-page applications with React: components, props, state and hooks, through hands-on tasks and team projects under mentor guidance.</p>
+        </li>
+        <li class="reveal">
+          <span class="when">Oct 2026 – Dec 2026</span>
+          <h3>Web Design Trainee</h3>
+          <p class="where">National Telecommunication Institute (NTI)</p>
+          <p>Built responsive pages with HTML5, CSS3 and JavaScript using Flexbox and Grid. Designed and delivered the Flona online store as the graduation project.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt" id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Skills</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+          <h3>Front-End</h3>
+          <ul class="chips"><li>React</li><li>JavaScript (ES6+)</li><li>HTML5</li><li>CSS3</li><li>Responsive Design</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+          <h3>Programming</h3>
+          <ul class="chips"><li>JavaScript</li><li>Python</li><li>C#</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+          <h3>Tools</h3>
+          <ul class="chips"><li>Git &amp; GitHub</li><li>GitHub Pages</li><li>VS Code</li><li>Chrome DevTools</li></ul>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg></div>
+          <h3>Soft Skills</h3>
+          <ul class="chips"><li>Problem solving</li><li>Analytical thinking</li><li>Teamwork</li><li>Fast learner</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Projects</p>
+        <h2>Selected work</h2>
+      </div>
+      <article class="project reveal">
+        <a class="project-shot" href="https://malak-elsaty77.github.io/shopping-online/" target="_blank" rel="noopener" aria-label="Open Flona live demo">
+          <div class="browser-bar"><span></span><span></span><span></span><em>malak-elsaty77.github.io/shopping-online</em></div>
+          <div class="shot-grid">
+            <img src="assets/flona/helz.jpeg" alt="Burgundy heels product photo from Flona" loading="lazy">
+            <img src="assets/flona/bag.jpeg" alt="Leather handbag product photo from Flona" loading="lazy">
+            <img src="assets/flona/clothes.jpeg" alt="Silk dress product photo from Flona" loading="lazy">
+            <img src="assets/flona/access-4.jpeg" alt="Accessories product photo from Flona" loading="lazy">
+            <span class="shot-label">FLONA</span>
+          </div>
+        </a>
+        <div class="project-body">
+          <p class="project-tag">NTI graduation project</p>
+          <h3>Flona – Fashion &amp; Accessories Store</h3>
+          <p>A front-end online store for women's clothes, bags, heels and accessories, with a full-width video hero and a warm burgundy and beige look.</p>
+          <ul class="ticks">
+            <li>Catalog of 16 products with category filtering, sale badges and out-of-stock states</li>
+            <li>Shopping cart, checkout with three payment options and a reviews section</li>
+            <li>Built with vanilla JavaScript and deployed on GitHub Pages</li>
+          </ul>
+          <ul class="chips small"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          <div class="project-links">
+            <a class="btn btn-primary" href="https://malak-elsaty77.github.io/shopping-online/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn btn-ghost" href="https://github.com/Malak-Elsaty77/shopping-online" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </div>
+      </article>
+      <p class="more reveal">More React projects are on the way from the IEEE training program.</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Services</p>
+        <h2>How I can help</h2>
+      </div>
+      <div class="services-grid">
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="13" height="10" rx="1.5"/><rect x="17" y="8" width="4.5" height="9" rx="1"/><path d="M6 18h6"/></svg></div>
+          <h3>Responsive Websites</h3>
+          <p>Websites that look and work well on phones, tablets and desktops, built with clean HTML, CSS and JavaScript.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+          <h3>Landing Pages</h3>
+          <p>Single-page sites for a product, a service or an event, with a clear layout and a strong call to action.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div>
+          <h3>Design to Code</h3>
+          <p>Turning a design or mock-up into a working, pixel-accurate web page with attention to spacing and detail.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10m0 0-4-4m4 4 4-4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg></div>
+          <h3>Fixes &amp; Deployment</h3>
+          <p>Fixing layout bugs and broken assets, and publishing static sites on GitHub Pages so they are live and shareable.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Achievements</p>
+        <h2>Milestones so far</h2>
+      </div>
+      <div class="stats reveal">
+        <div><strong>2</strong><span>Training programs</span></div>
+        <div><strong>1</strong><span>Live project</span></div>
+        <div><strong>16</strong><span>Products in Flona</span></div>
+        <div><strong>3</strong><span>Programming languages</span></div>
+      </div>
+      <div class="achievements-grid">
+        <article class="achievement reveal">
+          <div class="ach-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14 -1.5 7 5-2.5 5 2.5-1.5-7"/></svg></div>
+          <div>
+            <h3>Completed NTI Web Design training</h3>
+            <p class="ach-meta">National Telecommunication Institute · Dec 2026</p>
+            <p>Finished the Web Design track covering HTML5, CSS3, JavaScript and responsive layout.</p>
+          </div>
+        </article>
+        <article class="achievement reveal">
+          <div class="ach-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c3-1 5-3 6-6l4-4a3 3 0 0 0-4-4l-4 4c-3 1-5 3-6 6"/><path d="M14 6l4 4M5 19l-1 1"/></svg></div>
+          <div>
+            <h3>Launched the Flona graduation project</h3>
+            <p class="ach-meta">NTI graduation project · Live on GitHub Pages</p>
+            <p>Designed and shipped a complete online store front end that anyone can visit and use.</p>
+          </div>
+        </article>
+        <article class="achievement reveal">
+          <div class="ach-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg></div>
+          <div>
+            <h3>Joined the IEEE React program</h3>
+            <p class="ach-meta">IEEE · Dec 2026</p>
+            <p>Started advanced front-end training focused on building single-page applications with React.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="container contact reveal">
+      <p class="kicker">Contact</p>
+      <h2>Let's work together</h2>
+      <p class="contact-lead">I'm open to internships, freelance work and collaboration on front-end projects.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:elsaftymalak920@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+          <span><strong>Email</strong>elsaftymalak920@gmail.com</span>
+        </a>
+        <a class="contact-card" href="tel:+201098199455">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 12l5 2v3a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+          <span><strong>Phone</strong>+20 109 819 9455</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/malak-elsafty/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg>
+          <span><strong>LinkedIn</strong>in/malak-elsafty</span>
+        </a>
+        <a class="contact-card" href="https://github.com/Malak-Elsaty77" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+          <span><strong>GitHub</strong>Malak-Elsaty77</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="year">2026</span> Malak El-Safty</p>
+    <a href="#top" class="to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
