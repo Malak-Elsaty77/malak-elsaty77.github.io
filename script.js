@@ -72,7 +72,7 @@
 
   // Typing effect: types "Front-End Developer · React", pauses, erases, repeats
   var typed = document.querySelector('.typed');
-  if (typed && !reduceMotion) {
+  if (typed) {
     var parts = [
       { text: 'Front-End Developer ', cls: '' },
       { text: '·', cls: 'dot' },
@@ -112,7 +112,7 @@
 
   // Custom cursor: dot + trailing ring, grows over links/buttons, sparks on click
   var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  if (fine && !reduceMotion) {
+  if (fine) {
     var dot = document.querySelector('.cursor-dot');
     var ring = document.querySelector('.cursor-ring');
     var mx = -100, my = -100, rx = -100, ry = -100;
